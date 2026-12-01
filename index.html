@@ -1,11 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<h1>Welcome to My Website</h1>
-    
+<body>
+
+<header>
+    <h2>MyPortfolio.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <h3>Hello, Welcome to my Portfolio</h3>
+        <h1>I'm <span>Preksha</span></h1>
+        <h2>Information+ Science Engineering Student</h2>
+        <p>
+            Passionate about programming, technology,
+            creativity and innovation.
+        </p>
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+</section>
+
+<section id="about">
+    <h1>About Me</h1>
+    <div class="about-box">
+        <p>
+            I am an engineering student interested in
+            software development and web technologies.
+            I enjoy learning new programming languages,
+            solving problems and creating innovative projects.
+            My goal is to become a skilled software developer.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h1>My Education</h1>
+    <div class="cards">
+        <div class="card">
+            <h3>Engineering</h3>
+            <p>Computer Science Engineering</p>
+            <p>2024 - Present</p>
+        </div>
+
+        <div class="card">
+            <h3>Pre-University</h3>
+            <p>Science Stream</p>
+            <p>Completed</p>
+        </div>
+
+        <div class="card">
+            <h3>School</h3>
+            <p>Secondary Education</p>
+            <p>Completed</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h1>Technical Skills</h1>
+    <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">Java</div>
+        <div class="card">C Programming</div>
+        <div class="card">Python</div>
+        <div class="card">SQL</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h1>My Projects</h1>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Road Condition Detector</h3>
+            <p>
+                A project that detects road conditions
+                using technology and image processing.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Library Management System</h3>
+            <p>
+                A system to manage books, issue books
+                and maintain library records.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Landslide Early Warning System</h3>
+            <p>
+                An IoT and AI-based project for
+                monitoring landslide risks and sending alerts.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h1>Contact Me</h1>
+    <p>Have a project or opportunity? Send me a message!</p>
+
+    <form action="contact" method="post">
+        <input type="text" name="name"
+               placeholder="Enter Your Name" required>
+
+        <input type="email" name="email"
+               placeholder="Enter Your Email" required>
+
+        <textarea name="message"
+                  placeholder="Write Your Message"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
 </body>
 </html>
